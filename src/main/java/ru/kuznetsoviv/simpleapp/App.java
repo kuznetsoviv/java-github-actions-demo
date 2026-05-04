@@ -7,4 +7,8 @@ public class App {
         return "Hello, " + name + "!";
     }
 
+    public static String bye(String name) {
+        return "Buy, " + name + "!";
+    }
+
 }
