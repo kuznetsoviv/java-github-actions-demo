@@ -11,4 +11,8 @@ public class App {
         return "Buy, " + name + "!";
     }
 
+    public static String talk(String name) {
+        return "Talk to " + name + "!";
+    }
+
 }
